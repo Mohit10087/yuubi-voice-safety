@@ -3,7 +3,7 @@
 Candidate Name: Mohit Miglani  
 Institution & Roll Identifier: VIT | 23BCE0368  
 GitHub Repository Link: https://github.com/Mohit10087/yuubi-voice-safety  
-Target Commit Hash: To be completed at submission freeze
+Target Commit Hash: 204aab44a86fab72331ea2f5728b5c06d81a1db1
 
 ## 1. Problem Definition
 
